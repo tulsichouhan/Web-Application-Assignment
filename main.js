@@ -1,0 +1,1 @@
+console.log("Flipr Full Stack App Loaded");
