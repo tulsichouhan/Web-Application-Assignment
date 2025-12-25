@@ -1,0 +1,11 @@
+<h2>Admin Panel</h2>
+
+<h3>Contacts</h3>
+{% for c in contacts %}
+<p>{{ c.name }} | {{ c.email }} | {{ c.mobile }}</p>
+{% endfor %}
+
+<h3>Subscribers</h3>
+{% for s in subscribers %}
+<p>{{ s.email }}</p>
+{% endfor %}

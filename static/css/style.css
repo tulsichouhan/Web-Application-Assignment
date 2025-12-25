@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: white;
+}
+
+.navbar a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.btn {
+    background: orange;
+    padding: 8px 15px;
+    color: white;
+    border-radius: 5px;
+}
+
+
+/* HERO */
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #f5f7fa;
+    padding: 50px;
+}
+
+.hero-form {
+    background: #2c4c8a;
+    padding: 20px;
+    color: white;
+    width: 300px;
+}
+
+.hero-form input,
+.hero-form button {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+}
+
+
+/* WHY */
+
+.why {
+    text-align: center;
+    padding: 40px;
+}
+
+.why-box {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    margin: 10px;
+    padding: 20px;
+    background: #eef;
+    width: 200px;
+}
+
+
+/* PROJECTS */
+
+.projects {
+    padding: 40px;
+    background: #f9f9f9;
+}
+
+.project-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    width: 220px;
+    margin: 10px;
+    background: white;
+    padding: 10px;
+}
+
+
+/* CLIENTS */
+
+.clients {
+    padding: 40px;
+}
+
+.client-grid {
+    display: flex;
+}
+
+.client-card {
+    margin: 10px;
+    padding: 15px;
+    background: #f1f1f1;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #1d3c6a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
